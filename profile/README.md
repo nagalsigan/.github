@@ -42,30 +42,30 @@
     <td><img src="https://raw.githubusercontent.com/nagalsigan/.github/main/profile/assets/screenshot-2.png" alt="가는 길 내내 한 문장으로. 암사역에서 내리세요" /></td>
     <td><img src="https://raw.githubusercontent.com/nagalsigan/.github/main/profile/assets/screenshot-3.png" alt="잠금화면에서 바로 봐요" /></td>
     <td><img src="https://raw.githubusercontent.com/nagalsigan/.github/main/profile/assets/screenshot-4.png" alt="놓쳐도 다음 차로 다시. 8분 뒤에 다음 차가 와요" /></td>
-    <td><img src="https://raw.githubusercontent.com/nagalsigan/.github/main/profile/assets/screenshot-5.png" alt="출근길은 한 번만 등록" /></td>
   </tr>
   <tr>
     <td align="center">나갈 시간을 알려줘요</td>
     <td align="center">가는 길 내내 한 문장으로</td>
     <td align="center">잠금화면에서 바로 봐요</td>
     <td align="center">놓쳐도 다음 차로 다시</td>
-    <td align="center">출근길은 한 번만 등록</td>
   </tr>
 </table>
 
 ## 쓰는 법
 
-1. **출근길을 한 번 등록해요.** 걷기와 버스, 지하철을 순서대로 넣어요.
-2. **출근 시작을 눌러요.** 평일 아침에는 알림으로 먼저 물어봐요.
+1. **갈 곳을 찾아요.** 지금 나가면 언제 닿는지로 길을 보여드려요.
+2. **자주 가는 길은 저장해요.** 다음부터는 출발만 누르면 돼요.
 3. **문장대로 움직여요.** 차를 놓치면 버튼 한 번으로 다시 계산해요.
 
-앱을 열지 않아도 다음 할 일이 잠금화면에 떠요. 캐릭터가 출근길 어디쯤인지 보여줘요.
+가는 중에 더 빨리 닿는 쪽이 생기면 내릴 역과 탈 차를 바꿔 알려드려요.
+
+앱을 열지 않아도 다음 할 일이 잠금화면에 떠요. 캐릭터가 가는 길 어디쯤인지 보여줘요.
 
 ## 지키는 것
 
 - 계정을 만들지 않습니다.
-- 위치 정보를 쓰지 않습니다.
-- 출근하는 동안 서버로 보낸 값은 도착하면 지웁니다.
+- 위치는 장소를 고를 때와 도착을 알아챌 때만 읽습니다.
+- 안내하는 동안 서버가 받은 길은 도착하면 지웁니다.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/nagalsigan/.github/main/profile/assets/icon.png" alt="나갈시간 앱 아이콘" width="72" /><br />
